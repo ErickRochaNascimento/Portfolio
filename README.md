@@ -1,30 +1,40 @@
-# Portfolio Pessoal
+# Portfólio Pessoal
 
-Este repositório contém o código-fonte do meu **Portfólio Pessoal**, uma página web desenvolvida para apresentar meus projetos, habilidades e informações de contato.
+Página web que apresenta meus projetos, habilidades e informações de contato.
 
-## 🎯 Objetivo
+> **Contexto:** Projeto pessoal
+> **Demo / site:** https://ericknascimento.vercel.app/
 
-Servir como um cartão de visitas digital, permitindo que recrutadores, colegas e interessados possam visualizar meu trabalho e trajetória profissional de forma organizada.
+## Sobre
 
-## 💡 Funcionalidades
+O portfólio serve como um cartão de visitas digital, permitindo que recrutadores, colegas e interessados visualizem meu trabalho e minha trajetória profissional de forma organizada.
 
-*   **Design Responsivo:** O layout se adapta a diferentes tamanhos de tela (desktop, tablet e mobile).
-*   **Seções Chave:** Inclui seções como "Sobre Mim", "Habilidades", "Projetos" e "Contato".
-*   **Links Diretos:** Fornece links diretos para os repositórios dos projetos em destaque.
+## Funcionalidades
 
-## 🛠️ Tecnologias Utilizadas
+- Design responsivo: o layout se adapta a diferentes tamanhos de tela (desktop, tablet e mobile)
+- Seções "Sobre Mim", "Habilidades", "Projetos" e "Contato"
+- Links diretos para os repositórios dos projetos em destaque
 
-*   **HTML5:** Estrutura semântica da página.
-*   **CSS3:** Estilização e design.
-*   **JavaScript:** Para interatividade e possíveis animações.
+## Tecnologias
 
-## 🌐 Acesse o Portfólio Online
+- HTML5 — estrutura semântica da página
+- CSS3 — estilização e design
+- JavaScript — interatividade e animações
 
-Você pode visualizar a versão mais recente do meu portfólio através do GitHub Pages:
+## Pré-requisitos
 
-👉 **[Link para o Portfólio Online]** (https://ericknascimento.vercel.app/)
+Nenhum — basta abrir no navegador.
 
-## 🧑‍💻 Autor
+## Como visualizar
 
-**Erick Rocha Nascimento**  
-🔗 [LinkedIn](https://www.linkedin.com/in/erickrochanascimento) | [GitHub](https://github.com/ErickRochaNascimento)
+```bash
+git clone https://github.com/ErickRochaNascimento/Portfolio.git
+```
+
+Depois, abra o arquivo `index.html` no navegador. A versão online está disponível em https://ericknascimento.vercel.app/
+
+## Autor
+
+**Erick Rocha Luciano Nascimento** — Análise e Desenvolvimento de Sistemas (IFBA)
+- GitHub: https://github.com/ErickRochaNascimento
+- LinkedIn: https://www.linkedin.com/in/erickrochanascimento
