@@ -185,6 +185,18 @@ header nav ul li:hover::after {
 
 }
 
+.titulo {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: #00f7ff;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    max-width: 100%;
+    text-align: left;
+    margin-right: 25%;
+}
+
 .subtitulo {
     font-size: 1.2rem;
     text-transform: uppercase;
